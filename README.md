@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Rory 👋
 
-<!--
-**RahafHadji/RahafHAdji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student passionate about software engineering and building clean, practical web applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Backend Development
+- 🌱 Currently learning FastAPI, SQLAlchemy, and Docker
+- 🎯 Goal: Become a Software Engineer
+- 📍 Algeria
+
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- C/C++
+- Java
+- PHP
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+### Frameworks & Tools
+- FastAPI
+- SQLAlchemy
+- MySQL
+- Git & GitHub
+- VS Code
+- Figma
+- Canva
+
+## 📂 Featured Projects
+
+### Portfolio Website
+A modern personal portfolio showcasing my projects and skills.
+
+### Energea Gym Website
+A responsive gym website built as a university project.
+
+## 📫 Contact
+
+- Portfolio: https://yourwebsite.com
+- Email: your@email.com
+- LinkedIn: https://linkedin.com/in/yourusername
