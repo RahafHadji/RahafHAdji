@@ -40,6 +40,6 @@ A responsive gym website built as a university project.
 
 ## 📫 Contact
 
-- Portfolio: https://yourwebsite.com
-- Email: your@email.com
-- LinkedIn: https://linkedin.com/in/yourusername
+- Portfolio: https://????.com
+- Email: rh.thepersonalmail@email.com
+- LinkedIn: https://linkedin.com/in/the-little-programmer-5634243a6
